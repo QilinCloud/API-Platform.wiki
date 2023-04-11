@@ -1,1 +1,1 @@
-The documentation can be found here: [documentation.api.qilin.cloud/offer](https://documentation.api.qilin.cloud/offer/)
+The documentation can be found here: [documentation.api.qilin.cloud/platform](https://documentation.api.qilin.cloud/platform/)
